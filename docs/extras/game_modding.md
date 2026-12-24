@@ -25,7 +25,7 @@ Check the section below to find your mod's folder/file structure, then install y
 
 :::
 
-In the image below, you can see a Batman skin mod being used in The Legend of Zelda: Breath of the Wild. In this example, the title ID and mod installation directory would be `sd:/atmosphere/contents/0100509005AF2000/`.
+In the image below, you can see a Batman skin mod being used in The Legend of Zelda: Breath of the Wild. In this example, the title ID and mod installation directory would be `sd:/atmosphere/contents/01007EF00011E000/`.
 
 ![ExampleGameMod](../extras/img/game_modding.jpg)
 
