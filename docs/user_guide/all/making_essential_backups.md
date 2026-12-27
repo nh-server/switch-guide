@@ -19,6 +19,14 @@ It's highly recommended that you use an microSD card that is formatted to FAT32 
 
 :::
 
+::: tip
+
+**Already in sysCFW or emuMMC?**
+
+If you have been sent this guide after you are already booted into Atmosphere (whether that is sysCFW or emuMMC), you can reboot to Hekate by holding the power button until the power options appear and pressing **Reboot**. This should boot you into Hekate, allowing you to skip Step 1 **(and step 1 only)** of the guide. If for any reason it doesn't, follow all the steps below.
+
+:::
+
 ## Instructions
 
 1. Enter RCM and inject the hekate payload.
